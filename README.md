@@ -1,7 +1,7 @@
 # Plateforme Intelligente de Gestion des Partenariats Huawei
 
 <p align="center">
-  📄 <a href="docs/Soutenance_Huawei_Cloud_Match_Maram_Bougossa.pdf"><b>Voir la présentation de soutenance (PDF)</b></a>
+  <a href="docs/Soutenance_Huawei_Cloud_Match_Maram_Bougossa.pdf"><b>Voir la présentation de soutenance (PDF)</b></a>
 </p>
 
 <p align="center">
